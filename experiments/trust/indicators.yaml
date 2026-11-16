@@ -1,19 +1,19 @@
 citations:
   arxiv_id: null
-  as_of: '2026-11-09'
+  as_of: '2026-11-16'
   count: null
   note: "no public paper to count citations of yet \u2014 the arXiv id is recorded\
     \ in experiments/trust/sources.yaml when the paper exists"
   source: semanticscholar
 github:
-  as_of: '2026-11-09'
+  as_of: '2026-11-16'
   issues_from_strangers: 0
   issues_total: 1
   pulls_from_strangers: 0
   pulls_total: 0
   repository: li-ch/essun
 repo:
-  as_of_commit: 53e200bc4bb2029e69739c493e0594d5abd47646
+  as_of_commit: 514d3a753c7443be221dbd2512e8d0c50fcf61b0
   community_submissions_total: 0
   externally_reproduced_total: 0
   reproduction_attempts_total: 0
